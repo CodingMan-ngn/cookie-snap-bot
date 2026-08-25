@@ -1,0 +1,12 @@
+{
+  "name": "cookie-snap-key-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for generating Cookie Snap license keys",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0"
+  }
+}
